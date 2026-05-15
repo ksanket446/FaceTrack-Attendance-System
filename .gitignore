@@ -1,0 +1,28 @@
+# Java (Spring Boot)
+backend/target/
+backend/.mvn/
+backend/*.jar
+backend/*.war
+
+# Node (React)
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/npm-debug.log*
+
+# Python (AI Service)
+ai-service/venv/
+ai-service/__pycache__/
+ai-service/*.pyc
+ai-service/.env
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.DS_Store
+
+# Temporary
+task.md
+walkthrough.md
+implementation_plan.md

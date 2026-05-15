@@ -1,0 +1,638 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------------< com.facetrack:backend >------------------------
+[INFO] Building backend 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ backend ---
+[INFO] Deleting C:\Users\KIIT0001\Desktop\Project\backend\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ backend ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ backend ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 59 source files with javac [debug release 17] to target\classes
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/student/StudentService.java:[3,33] cannot access com.facetrack.student.dto.FaceEncodingResponse
+  bad source file: C:\Users\KIIT0001\Desktop\Project\backend\src\main\java\com\facetrack\student\dto\FaceEncodingResponse.java
+    file does not contain class com.facetrack.student.dto.FaceEncodingResponse
+    Please remove or make sure it appears in the correct subdirectory of the sourcepath.
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/attendance/AttendanceService.java:[4,36] cannot access com.facetrack.attendance.dto.FaceVerifyResponse
+  bad source file: C:\Users\KIIT0001\Desktop\Project\backend\src\main\java\com\facetrack\attendance\dto\FaceVerifyResponse.java
+    file does not contain class com.facetrack.attendance.dto.FaceVerifyResponse
+    Please remove or make sure it appears in the correct subdirectory of the sourcepath.
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/student/dto/FaceEncodingResponse.java:[9,8] duplicate class: com.facetrack.student.FaceEncodingResponse
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/attendance/dto/FaceVerifyResponse.java:[7,8] duplicate class: com.facetrack.attendance.FaceVerifyResponse
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/report/ReportService.java:[37,54] cannot find symbol
+  symbol:   method getUser()
+  location: variable profile of type com.facetrack.student.StudentProfile
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/report/ReportService.java:[38,61] cannot find symbol
+  symbol:   method getRollNumber()
+  location: variable profile of type com.facetrack.student.StudentProfile
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/report/ReportService.java:[49,30] cannot find symbol
+  symbol:   method getSubjectName()
+  location: variable res of type com.facetrack.analytics.StudentAnalyticsResponse
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/report/ReportService.java:[50,45] cannot find symbol
+  symbol:   method getTotalSessions()
+  location: variable res of type com.facetrack.analytics.StudentAnalyticsResponse
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/report/ReportService.java:[51,45] cannot find symbol
+  symbol:   method getAttendedSessions()
+  location: variable res of type com.facetrack.analytics.StudentAnalyticsResponse
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/report/ReportService.java:[52,52] cannot find symbol
+  symbol:   method getAttendancePercentage()
+  location: variable res of type com.facetrack.analytics.StudentAnalyticsResponse
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/analytics/AnalyticsService.java:[37,35] cannot find symbol
+  symbol:   method getSubject()
+  location: variable s of type com.facetrack.session.AttendanceSession
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/analytics/AnalyticsService.java:[37,71] cannot find symbol
+  symbol:   method getId()
+  location: variable subject of type com.facetrack.subject.Subject
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/analytics/AnalyticsService.java:[44,91] cannot find symbol
+  symbol:   method getId()
+  location: variable s of type com.facetrack.session.AttendanceSession
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/analytics/AnalyticsService.java:[51,51] cannot find symbol
+  symbol:   method builder()
+  location: class com.facetrack.analytics.StudentAnalyticsResponse
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/analytics/AnalyticsService.java:[52,39] cannot find symbol
+  symbol:   method getId()
+  location: variable subject of type com.facetrack.subject.Subject
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/analytics/AnalyticsService.java:[53,41] cannot find symbol
+  symbol:   method getName()
+  location: variable subject of type com.facetrack.subject.Subject
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/auth/AuthService.java:[26,47] cannot find symbol
+  symbol:   method getEmail()
+  location: variable request of type com.facetrack.auth.dto.RegisterRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/auth/AuthService.java:[30,25] cannot find symbol
+  symbol:   method builder()
+  location: class com.facetrack.user.User
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/auth/AuthService.java:[31,30] cannot find symbol
+  symbol:   method getName()
+  location: variable request of type com.facetrack.auth.dto.RegisterRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/auth/AuthService.java:[32,31] cannot find symbol
+  symbol:   method getEmail()
+  location: variable request of type com.facetrack.auth.dto.RegisterRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/auth/AuthService.java:[33,57] cannot find symbol
+  symbol:   method getPassword()
+  location: variable request of type com.facetrack.auth.dto.RegisterRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/auth/AuthService.java:[34,30] cannot find symbol
+  symbol:   method getRole()
+  location: variable request of type com.facetrack.auth.dto.RegisterRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/auth/AuthService.java:[35,31] cannot find symbol
+  symbol:   method getPhone()
+  location: variable request of type com.facetrack.auth.dto.RegisterRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/auth/AuthService.java:[40,41] constructor CustomUserDetails in class com.facetrack.security.CustomUserDetails cannot be applied to given types;
+  required: no arguments
+  found:    com.facetrack.user.User
+  reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/auth/AuthService.java:[43,28] cannot find symbol
+  symbol:   method builder()
+  location: class com.facetrack.auth.dto.AuthResponse
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/auth/AuthService.java:[45,25] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.facetrack.user.User
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/auth/AuthService.java:[46,27] cannot find symbol
+  symbol:   method getName()
+  location: variable user of type com.facetrack.user.User
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/auth/AuthService.java:[47,28] cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type com.facetrack.user.User
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/auth/AuthService.java:[48,27] cannot find symbol
+  symbol:   method getRole()
+  location: variable user of type com.facetrack.user.User
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/auth/AuthService.java:[55,32] cannot find symbol
+  symbol:   method getEmail()
+  location: variable request of type com.facetrack.auth.dto.LoginRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/auth/AuthService.java:[56,32] cannot find symbol
+  symbol:   method getPassword()
+  location: variable request of type com.facetrack.auth.dto.LoginRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/auth/AuthService.java:[60,55] cannot find symbol
+  symbol:   method getEmail()
+  location: variable request of type com.facetrack.auth.dto.LoginRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/auth/AuthService.java:[63,41] constructor CustomUserDetails in class com.facetrack.security.CustomUserDetails cannot be applied to given types;
+  required: no arguments
+  found:    com.facetrack.user.User
+  reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/auth/AuthService.java:[66,28] cannot find symbol
+  symbol:   method builder()
+  location: class com.facetrack.auth.dto.AuthResponse
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/auth/AuthService.java:[68,25] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.facetrack.user.User
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/auth/AuthService.java:[69,27] cannot find symbol
+  symbol:   method getName()
+  location: variable user of type com.facetrack.user.User
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/auth/AuthService.java:[70,28] cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type com.facetrack.user.User
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/auth/AuthService.java:[71,27] cannot find symbol
+  symbol:   method getRole()
+  location: variable user of type com.facetrack.user.User
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/session/AttendanceSessionService.java:[31,61] cannot find symbol
+  symbol:   method getSubjectId()
+  location: variable request of type com.facetrack.session.dto.StartSessionRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/session/AttendanceSessionService.java:[35,106] cannot find symbol
+  symbol:   method getId()
+  location: variable subject of type com.facetrack.subject.Subject
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/session/AttendanceSessionService.java:[37,14] cannot find symbol
+  symbol:   method setActive(boolean)
+  location: variable s of type com.facetrack.session.AttendanceSession
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/session/AttendanceSessionService.java:[38,14] cannot find symbol
+  symbol:   method setEndTime(java.time.LocalDateTime)
+  location: variable s of type com.facetrack.session.AttendanceSession
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/session/AttendanceSessionService.java:[42,57] cannot find symbol
+  symbol:   method builder()
+  location: class com.facetrack.session.AttendanceSession
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/session/AttendanceSessionService.java:[59,16] cannot find symbol
+  symbol:   method setActive(boolean)
+  location: variable session of type com.facetrack.session.AttendanceSession
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/session/AttendanceSessionService.java:[60,16] cannot find symbol
+  symbol:   method setEndTime(java.time.LocalDateTime)
+  location: variable session of type com.facetrack.session.AttendanceSession
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/session/AttendanceSessionService.java:[73,31] cannot find symbol
+  symbol:   method builder()
+  location: class com.facetrack.session.dto.SessionResponse
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/session/AttendanceSessionService.java:[74,35] cannot find symbol
+  symbol:   method getId()
+  location: variable session of type com.facetrack.session.AttendanceSession
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/session/AttendanceSessionService.java:[75,35] cannot find symbol
+  symbol:   method getSubject()
+  location: variable session of type com.facetrack.session.AttendanceSession
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/session/AttendanceSessionService.java:[76,37] cannot find symbol
+  symbol:   method getSubject()
+  location: variable session of type com.facetrack.session.AttendanceSession
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/session/AttendanceSessionService.java:[77,35] cannot find symbol
+  symbol:   method getStartedBy()
+  location: variable session of type com.facetrack.session.AttendanceSession
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/session/AttendanceSessionService.java:[78,35] cannot find symbol
+  symbol:   method getStartTime()
+  location: variable session of type com.facetrack.session.AttendanceSession
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/session/AttendanceSessionService.java:[79,33] cannot find symbol
+  symbol:   method getEndTime()
+  location: variable session of type com.facetrack.session.AttendanceSession
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/session/AttendanceSessionService.java:[80,32] cannot find symbol
+  symbol:   method getQrCode()
+  location: variable session of type com.facetrack.session.AttendanceSession
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/session/AttendanceSessionService.java:[81,34] cannot find symbol
+  symbol:   method isActive()
+  location: variable session of type com.facetrack.session.AttendanceSession
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/student/StudentService.java:[39,47] cannot find symbol
+  symbol:   method getEmail()
+  location: variable request of type com.facetrack.student.dto.StudentRegisterRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/student/StudentService.java:[42,62] cannot find symbol
+  symbol:   method getRollNumber()
+  location: variable request of type com.facetrack.student.dto.StudentRegisterRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/student/StudentService.java:[46,64] cannot find symbol
+  symbol:   method getDepartmentId()
+  location: variable request of type com.facetrack.student.dto.StudentRegisterRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/student/StudentService.java:[50,65] cannot find symbol
+  symbol:   method getFaceImageBase64()
+  location: variable request of type com.facetrack.student.dto.StudentRegisterRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/student/StudentService.java:[54,25] cannot find symbol
+  symbol:   method builder()
+  location: class com.facetrack.user.User
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/student/StudentService.java:[55,30] cannot find symbol
+  symbol:   method getName()
+  location: variable request of type com.facetrack.student.dto.StudentRegisterRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/student/StudentService.java:[56,31] cannot find symbol
+  symbol:   method getEmail()
+  location: variable request of type com.facetrack.student.dto.StudentRegisterRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/student/StudentService.java:[57,57] cannot find symbol
+  symbol:   method getPassword()
+  location: variable request of type com.facetrack.student.dto.StudentRegisterRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/student/StudentService.java:[59,31] cannot find symbol
+  symbol:   method getPhone()
+  location: variable request of type com.facetrack.student.dto.StudentRegisterRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/student/StudentService.java:[64,48] cannot find symbol
+  symbol:   method builder()
+  location: class com.facetrack.student.StudentProfile
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/student/StudentService.java:[66,36] cannot find symbol
+  symbol:   method getRollNumber()
+  location: variable request of type com.facetrack.student.dto.StudentRegisterRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/student/StudentService.java:[86,45] cannot find symbol
+  symbol:   method getEncoding()
+  location: variable response of type com.facetrack.student.FaceEncodingResponse
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/student/StudentService.java:[89,28] cannot find symbol
+  symbol:   method getEncoding()
+  location: variable response of type com.facetrack.student.FaceEncodingResponse
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/student/StudentController.java:[26,107] cannot find symbol
+  symbol:   method getId()
+  location: variable profile of type com.facetrack.student.StudentProfile
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/security/CustomUserDetailsService.java:[21,16] constructor CustomUserDetails in class com.facetrack.security.CustomUserDetails cannot be applied to given types;
+  required: no arguments
+  found:    com.facetrack.user.User
+  reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/correction/CorrectionRequestService.java:[35,31] cannot find symbol
+  symbol:   method getUser()
+  location: variable p of type com.facetrack.student.StudentProfile
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/correction/CorrectionRequestService.java:[35,61] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.facetrack.user.User
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/correction/CorrectionRequestService.java:[39,71] cannot find symbol
+  symbol:   method getSessionId()
+  location: variable request of type com.facetrack.correction.dto.RaiseCorrectionRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/correction/CorrectionRequestService.java:[42,57] cannot find symbol
+  symbol:   method builder()
+  location: class com.facetrack.correction.CorrectionRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/correction/CorrectionRequestService.java:[45,32] cannot find symbol
+  symbol:   method getReason()
+  location: variable request of type com.facetrack.correction.dto.RaiseCorrectionRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/correction/CorrectionRequestService.java:[61,16] cannot find symbol
+  symbol:   method setStatus(com.facetrack.correction.CorrectionStatus)
+  location: variable request of type com.facetrack.correction.CorrectionRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/correction/CorrectionRequestService.java:[62,16] cannot find symbol
+  symbol:   method setReviewedBy(com.facetrack.user.User)
+  location: variable request of type com.facetrack.correction.CorrectionRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/correction/CorrectionRequestService.java:[65,51] cannot find symbol
+  symbol:   method builder()
+  location: class com.facetrack.attendance.AttendanceRecord
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/correction/CorrectionRequestService.java:[66,33] cannot find symbol
+  symbol:   method getStudent()
+  location: variable request of type com.facetrack.correction.CorrectionRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/correction/CorrectionRequestService.java:[67,33] cannot find symbol
+  symbol:   method getSession()
+  location: variable request of type com.facetrack.correction.CorrectionRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/correction/CorrectionRequestService.java:[82,16] cannot find symbol
+  symbol:   method setStatus(com.facetrack.correction.CorrectionStatus)
+  location: variable request of type com.facetrack.correction.CorrectionRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/correction/CorrectionRequestService.java:[83,16] cannot find symbol
+  symbol:   method setReviewedBy(com.facetrack.user.User)
+  location: variable request of type com.facetrack.correction.CorrectionRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/security/CustomUserDetails.java:[22,20] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.facetrack.user.User
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/security/CustomUserDetails.java:[27,83] cannot find symbol
+  symbol:   method getRole()
+  location: variable user of type com.facetrack.user.User
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/security/CustomUserDetails.java:[32,20] cannot find symbol
+  symbol:   method getPassword()
+  location: variable user of type com.facetrack.user.User
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/security/CustomUserDetails.java:[37,20] cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type com.facetrack.user.User
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/attendance/AttendanceService.java:[43,61] cannot find symbol
+  symbol:   method getSessionId()
+  location: variable request of type com.facetrack.attendance.dto.FaceAttendanceRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/attendance/AttendanceService.java:[45,35] cannot find symbol
+  symbol:   method getId()
+  location: variable profile of type com.facetrack.student.StudentProfile
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/attendance/AttendanceService.java:[45,52] cannot find symbol
+  symbol:   method getId()
+  location: variable session of type com.facetrack.session.AttendanceSession
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/attendance/AttendanceService.java:[47,51] cannot find symbol
+  symbol:   method getFaceEncoding()
+  location: variable profile of type com.facetrack.student.StudentProfile
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/attendance/AttendanceService.java:[47,78] cannot find symbol
+  symbol:   method getCapturedImageBase64()
+  location: variable request of type com.facetrack.attendance.dto.FaceAttendanceRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/attendance/AttendanceService.java:[58,61] cannot find symbol
+  symbol:   method getSessionId()
+  location: variable request of type com.facetrack.attendance.dto.QrAttendanceRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/attendance/AttendanceService.java:[60,21] cannot find symbol
+  symbol:   method getQrCode()
+  location: variable session of type com.facetrack.session.AttendanceSession
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/attendance/AttendanceService.java:[60,48] cannot find symbol
+  symbol:   method getQrCode()
+  location: variable request of type com.facetrack.attendance.dto.QrAttendanceRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/attendance/AttendanceService.java:[64,35] cannot find symbol
+  symbol:   method getId()
+  location: variable profile of type com.facetrack.student.StudentProfile
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/attendance/AttendanceService.java:[64,52] cannot find symbol
+  symbol:   method getId()
+  location: variable session of type com.facetrack.session.AttendanceSession
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/attendance/AttendanceService.java:[70,51] cannot find symbol
+  symbol:   method builder()
+  location: class com.facetrack.attendance.AttendanceRecord
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/attendance/AttendanceService.java:[80,48] cannot find symbol
+  symbol:   method builder()
+  location: class com.facetrack.websocket.AttendanceEvent
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/attendance/AttendanceService.java:[81,37] cannot find symbol
+  symbol:   method getUser()
+  location: variable profile of type com.facetrack.student.StudentProfile
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/attendance/AttendanceService.java:[82,32] cannot find symbol
+  symbol:   method getRollNumber()
+  location: variable profile of type com.facetrack.student.StudentProfile
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/attendance/AttendanceService.java:[83,33] cannot find symbol
+  symbol:   method getSubject()
+  location: variable session of type com.facetrack.session.AttendanceSession
+[INFO] 100 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.465 s
+[INFO] Finished at: 2026-05-11T23:55:11+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project backend: Compilation failure: Compilation failure: 
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/student/StudentService.java:[3,33] cannot access com.facetrack.student.dto.FaceEncodingResponse
+[ERROR]   bad source file: C:\Users\KIIT0001\Desktop\Project\backend\src\main\java\com\facetrack\student\dto\FaceEncodingResponse.java
+[ERROR]     file does not contain class com.facetrack.student.dto.FaceEncodingResponse
+[ERROR]     Please remove or make sure it appears in the correct subdirectory of the sourcepath.
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/attendance/AttendanceService.java:[4,36] cannot access com.facetrack.attendance.dto.FaceVerifyResponse
+[ERROR]   bad source file: C:\Users\KIIT0001\Desktop\Project\backend\src\main\java\com\facetrack\attendance\dto\FaceVerifyResponse.java
+[ERROR]     file does not contain class com.facetrack.attendance.dto.FaceVerifyResponse
+[ERROR]     Please remove or make sure it appears in the correct subdirectory of the sourcepath.
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/student/dto/FaceEncodingResponse.java:[9,8] duplicate class: com.facetrack.student.FaceEncodingResponse
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/attendance/dto/FaceVerifyResponse.java:[7,8] duplicate class: com.facetrack.attendance.FaceVerifyResponse
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/report/ReportService.java:[37,54] cannot find symbol
+[ERROR]   symbol:   method getUser()
+[ERROR]   location: variable profile of type com.facetrack.student.StudentProfile
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/report/ReportService.java:[38,61] cannot find symbol
+[ERROR]   symbol:   method getRollNumber()
+[ERROR]   location: variable profile of type com.facetrack.student.StudentProfile
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/report/ReportService.java:[49,30] cannot find symbol
+[ERROR]   symbol:   method getSubjectName()
+[ERROR]   location: variable res of type com.facetrack.analytics.StudentAnalyticsResponse
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/report/ReportService.java:[50,45] cannot find symbol
+[ERROR]   symbol:   method getTotalSessions()
+[ERROR]   location: variable res of type com.facetrack.analytics.StudentAnalyticsResponse
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/report/ReportService.java:[51,45] cannot find symbol
+[ERROR]   symbol:   method getAttendedSessions()
+[ERROR]   location: variable res of type com.facetrack.analytics.StudentAnalyticsResponse
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/report/ReportService.java:[52,52] cannot find symbol
+[ERROR]   symbol:   method getAttendancePercentage()
+[ERROR]   location: variable res of type com.facetrack.analytics.StudentAnalyticsResponse
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/analytics/AnalyticsService.java:[37,35] cannot find symbol
+[ERROR]   symbol:   method getSubject()
+[ERROR]   location: variable s of type com.facetrack.session.AttendanceSession
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/analytics/AnalyticsService.java:[37,71] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable subject of type com.facetrack.subject.Subject
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/analytics/AnalyticsService.java:[44,91] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable s of type com.facetrack.session.AttendanceSession
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/analytics/AnalyticsService.java:[51,51] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.facetrack.analytics.StudentAnalyticsResponse
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/analytics/AnalyticsService.java:[52,39] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable subject of type com.facetrack.subject.Subject
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/analytics/AnalyticsService.java:[53,41] cannot find symbol
+[ERROR]   symbol:   method getName()
+[ERROR]   location: variable subject of type com.facetrack.subject.Subject
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/auth/AuthService.java:[26,47] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable request of type com.facetrack.auth.dto.RegisterRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/auth/AuthService.java:[30,25] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.facetrack.user.User
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/auth/AuthService.java:[31,30] cannot find symbol
+[ERROR]   symbol:   method getName()
+[ERROR]   location: variable request of type com.facetrack.auth.dto.RegisterRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/auth/AuthService.java:[32,31] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable request of type com.facetrack.auth.dto.RegisterRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/auth/AuthService.java:[33,57] cannot find symbol
+[ERROR]   symbol:   method getPassword()
+[ERROR]   location: variable request of type com.facetrack.auth.dto.RegisterRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/auth/AuthService.java:[34,30] cannot find symbol
+[ERROR]   symbol:   method getRole()
+[ERROR]   location: variable request of type com.facetrack.auth.dto.RegisterRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/auth/AuthService.java:[35,31] cannot find symbol
+[ERROR]   symbol:   method getPhone()
+[ERROR]   location: variable request of type com.facetrack.auth.dto.RegisterRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/auth/AuthService.java:[40,41] constructor CustomUserDetails in class com.facetrack.security.CustomUserDetails cannot be applied to given types;
+[ERROR]   required: no arguments
+[ERROR]   found:    com.facetrack.user.User
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/auth/AuthService.java:[43,28] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.facetrack.auth.dto.AuthResponse
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/auth/AuthService.java:[45,25] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.facetrack.user.User
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/auth/AuthService.java:[46,27] cannot find symbol
+[ERROR]   symbol:   method getName()
+[ERROR]   location: variable user of type com.facetrack.user.User
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/auth/AuthService.java:[47,28] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type com.facetrack.user.User
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/auth/AuthService.java:[48,27] cannot find symbol
+[ERROR]   symbol:   method getRole()
+[ERROR]   location: variable user of type com.facetrack.user.User
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/auth/AuthService.java:[55,32] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable request of type com.facetrack.auth.dto.LoginRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/auth/AuthService.java:[56,32] cannot find symbol
+[ERROR]   symbol:   method getPassword()
+[ERROR]   location: variable request of type com.facetrack.auth.dto.LoginRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/auth/AuthService.java:[60,55] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable request of type com.facetrack.auth.dto.LoginRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/auth/AuthService.java:[63,41] constructor CustomUserDetails in class com.facetrack.security.CustomUserDetails cannot be applied to given types;
+[ERROR]   required: no arguments
+[ERROR]   found:    com.facetrack.user.User
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/auth/AuthService.java:[66,28] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.facetrack.auth.dto.AuthResponse
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/auth/AuthService.java:[68,25] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.facetrack.user.User
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/auth/AuthService.java:[69,27] cannot find symbol
+[ERROR]   symbol:   method getName()
+[ERROR]   location: variable user of type com.facetrack.user.User
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/auth/AuthService.java:[70,28] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type com.facetrack.user.User
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/auth/AuthService.java:[71,27] cannot find symbol
+[ERROR]   symbol:   method getRole()
+[ERROR]   location: variable user of type com.facetrack.user.User
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/session/AttendanceSessionService.java:[31,61] cannot find symbol
+[ERROR]   symbol:   method getSubjectId()
+[ERROR]   location: variable request of type com.facetrack.session.dto.StartSessionRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/session/AttendanceSessionService.java:[35,106] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable subject of type com.facetrack.subject.Subject
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/session/AttendanceSessionService.java:[37,14] cannot find symbol
+[ERROR]   symbol:   method setActive(boolean)
+[ERROR]   location: variable s of type com.facetrack.session.AttendanceSession
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/session/AttendanceSessionService.java:[38,14] cannot find symbol
+[ERROR]   symbol:   method setEndTime(java.time.LocalDateTime)
+[ERROR]   location: variable s of type com.facetrack.session.AttendanceSession
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/session/AttendanceSessionService.java:[42,57] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.facetrack.session.AttendanceSession
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/session/AttendanceSessionService.java:[59,16] cannot find symbol
+[ERROR]   symbol:   method setActive(boolean)
+[ERROR]   location: variable session of type com.facetrack.session.AttendanceSession
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/session/AttendanceSessionService.java:[60,16] cannot find symbol
+[ERROR]   symbol:   method setEndTime(java.time.LocalDateTime)
+[ERROR]   location: variable session of type com.facetrack.session.AttendanceSession
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/session/AttendanceSessionService.java:[73,31] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.facetrack.session.dto.SessionResponse
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/session/AttendanceSessionService.java:[74,35] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable session of type com.facetrack.session.AttendanceSession
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/session/AttendanceSessionService.java:[75,35] cannot find symbol
+[ERROR]   symbol:   method getSubject()
+[ERROR]   location: variable session of type com.facetrack.session.AttendanceSession
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/session/AttendanceSessionService.java:[76,37] cannot find symbol
+[ERROR]   symbol:   method getSubject()
+[ERROR]   location: variable session of type com.facetrack.session.AttendanceSession
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/session/AttendanceSessionService.java:[77,35] cannot find symbol
+[ERROR]   symbol:   method getStartedBy()
+[ERROR]   location: variable session of type com.facetrack.session.AttendanceSession
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/session/AttendanceSessionService.java:[78,35] cannot find symbol
+[ERROR]   symbol:   method getStartTime()
+[ERROR]   location: variable session of type com.facetrack.session.AttendanceSession
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/session/AttendanceSessionService.java:[79,33] cannot find symbol
+[ERROR]   symbol:   method getEndTime()
+[ERROR]   location: variable session of type com.facetrack.session.AttendanceSession
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/session/AttendanceSessionService.java:[80,32] cannot find symbol
+[ERROR]   symbol:   method getQrCode()
+[ERROR]   location: variable session of type com.facetrack.session.AttendanceSession
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/session/AttendanceSessionService.java:[81,34] cannot find symbol
+[ERROR]   symbol:   method isActive()
+[ERROR]   location: variable session of type com.facetrack.session.AttendanceSession
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/student/StudentService.java:[39,47] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable request of type com.facetrack.student.dto.StudentRegisterRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/student/StudentService.java:[42,62] cannot find symbol
+[ERROR]   symbol:   method getRollNumber()
+[ERROR]   location: variable request of type com.facetrack.student.dto.StudentRegisterRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/student/StudentService.java:[46,64] cannot find symbol
+[ERROR]   symbol:   method getDepartmentId()
+[ERROR]   location: variable request of type com.facetrack.student.dto.StudentRegisterRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/student/StudentService.java:[50,65] cannot find symbol
+[ERROR]   symbol:   method getFaceImageBase64()
+[ERROR]   location: variable request of type com.facetrack.student.dto.StudentRegisterRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/student/StudentService.java:[54,25] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.facetrack.user.User
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/student/StudentService.java:[55,30] cannot find symbol
+[ERROR]   symbol:   method getName()
+[ERROR]   location: variable request of type com.facetrack.student.dto.StudentRegisterRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/student/StudentService.java:[56,31] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable request of type com.facetrack.student.dto.StudentRegisterRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/student/StudentService.java:[57,57] cannot find symbol
+[ERROR]   symbol:   method getPassword()
+[ERROR]   location: variable request of type com.facetrack.student.dto.StudentRegisterRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/student/StudentService.java:[59,31] cannot find symbol
+[ERROR]   symbol:   method getPhone()
+[ERROR]   location: variable request of type com.facetrack.student.dto.StudentRegisterRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/student/StudentService.java:[64,48] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.facetrack.student.StudentProfile
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/student/StudentService.java:[66,36] cannot find symbol
+[ERROR]   symbol:   method getRollNumber()
+[ERROR]   location: variable request of type com.facetrack.student.dto.StudentRegisterRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/student/StudentService.java:[86,45] cannot find symbol
+[ERROR]   symbol:   method getEncoding()
+[ERROR]   location: variable response of type com.facetrack.student.FaceEncodingResponse
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/student/StudentService.java:[89,28] cannot find symbol
+[ERROR]   symbol:   method getEncoding()
+[ERROR]   location: variable response of type com.facetrack.student.FaceEncodingResponse
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/student/StudentController.java:[26,107] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable profile of type com.facetrack.student.StudentProfile
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/security/CustomUserDetailsService.java:[21,16] constructor CustomUserDetails in class com.facetrack.security.CustomUserDetails cannot be applied to given types;
+[ERROR]   required: no arguments
+[ERROR]   found:    com.facetrack.user.User
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/correction/CorrectionRequestService.java:[35,31] cannot find symbol
+[ERROR]   symbol:   method getUser()
+[ERROR]   location: variable p of type com.facetrack.student.StudentProfile
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/correction/CorrectionRequestService.java:[35,61] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.facetrack.user.User
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/correction/CorrectionRequestService.java:[39,71] cannot find symbol
+[ERROR]   symbol:   method getSessionId()
+[ERROR]   location: variable request of type com.facetrack.correction.dto.RaiseCorrectionRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/correction/CorrectionRequestService.java:[42,57] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.facetrack.correction.CorrectionRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/correction/CorrectionRequestService.java:[45,32] cannot find symbol
+[ERROR]   symbol:   method getReason()
+[ERROR]   location: variable request of type com.facetrack.correction.dto.RaiseCorrectionRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/correction/CorrectionRequestService.java:[61,16] cannot find symbol
+[ERROR]   symbol:   method setStatus(com.facetrack.correction.CorrectionStatus)
+[ERROR]   location: variable request of type com.facetrack.correction.CorrectionRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/correction/CorrectionRequestService.java:[62,16] cannot find symbol
+[ERROR]   symbol:   method setReviewedBy(com.facetrack.user.User)
+[ERROR]   location: variable request of type com.facetrack.correction.CorrectionRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/correction/CorrectionRequestService.java:[65,51] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.facetrack.attendance.AttendanceRecord
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/correction/CorrectionRequestService.java:[66,33] cannot find symbol
+[ERROR]   symbol:   method getStudent()
+[ERROR]   location: variable request of type com.facetrack.correction.CorrectionRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/correction/CorrectionRequestService.java:[67,33] cannot find symbol
+[ERROR]   symbol:   method getSession()
+[ERROR]   location: variable request of type com.facetrack.correction.CorrectionRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/correction/CorrectionRequestService.java:[82,16] cannot find symbol
+[ERROR]   symbol:   method setStatus(com.facetrack.correction.CorrectionStatus)
+[ERROR]   location: variable request of type com.facetrack.correction.CorrectionRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/correction/CorrectionRequestService.java:[83,16] cannot find symbol
+[ERROR]   symbol:   method setReviewedBy(com.facetrack.user.User)
+[ERROR]   location: variable request of type com.facetrack.correction.CorrectionRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/security/CustomUserDetails.java:[22,20] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.facetrack.user.User
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/security/CustomUserDetails.java:[27,83] cannot find symbol
+[ERROR]   symbol:   method getRole()
+[ERROR]   location: variable user of type com.facetrack.user.User
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/security/CustomUserDetails.java:[32,20] cannot find symbol
+[ERROR]   symbol:   method getPassword()
+[ERROR]   location: variable user of type com.facetrack.user.User
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/security/CustomUserDetails.java:[37,20] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type com.facetrack.user.User
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/attendance/AttendanceService.java:[43,61] cannot find symbol
+[ERROR]   symbol:   method getSessionId()
+[ERROR]   location: variable request of type com.facetrack.attendance.dto.FaceAttendanceRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/attendance/AttendanceService.java:[45,35] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable profile of type com.facetrack.student.StudentProfile
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/attendance/AttendanceService.java:[45,52] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable session of type com.facetrack.session.AttendanceSession
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/attendance/AttendanceService.java:[47,51] cannot find symbol
+[ERROR]   symbol:   method getFaceEncoding()
+[ERROR]   location: variable profile of type com.facetrack.student.StudentProfile
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/attendance/AttendanceService.java:[47,78] cannot find symbol
+[ERROR]   symbol:   method getCapturedImageBase64()
+[ERROR]   location: variable request of type com.facetrack.attendance.dto.FaceAttendanceRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/attendance/AttendanceService.java:[58,61] cannot find symbol
+[ERROR]   symbol:   method getSessionId()
+[ERROR]   location: variable request of type com.facetrack.attendance.dto.QrAttendanceRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/attendance/AttendanceService.java:[60,21] cannot find symbol
+[ERROR]   symbol:   method getQrCode()
+[ERROR]   location: variable session of type com.facetrack.session.AttendanceSession
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/attendance/AttendanceService.java:[60,48] cannot find symbol
+[ERROR]   symbol:   method getQrCode()
+[ERROR]   location: variable request of type com.facetrack.attendance.dto.QrAttendanceRequest
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/attendance/AttendanceService.java:[64,35] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable profile of type com.facetrack.student.StudentProfile
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/attendance/AttendanceService.java:[64,52] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable session of type com.facetrack.session.AttendanceSession
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/attendance/AttendanceService.java:[70,51] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.facetrack.attendance.AttendanceRecord
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/attendance/AttendanceService.java:[80,48] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.facetrack.websocket.AttendanceEvent
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/attendance/AttendanceService.java:[81,37] cannot find symbol
+[ERROR]   symbol:   method getUser()
+[ERROR]   location: variable profile of type com.facetrack.student.StudentProfile
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/attendance/AttendanceService.java:[82,32] cannot find symbol
+[ERROR]   symbol:   method getRollNumber()
+[ERROR]   location: variable profile of type com.facetrack.student.StudentProfile
+[ERROR] /C:/Users/KIIT0001/Desktop/Project/backend/src/main/java/com/facetrack/attendance/AttendanceService.java:[83,33] cannot find symbol
+[ERROR]   symbol:   method getSubject()
+[ERROR]   location: variable session of type com.facetrack.session.AttendanceSession
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

@@ -1,0 +1,55 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:15-alpine
+    container_name: facetrack-postgres
+    environment:
+      POSTGRES_USER: ${DB_USER:-postgres}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-postgres}
+      POSTGRES_DB: facetrack
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    networks:
+      - facetrack-net
+
+  ai-service:
+    build: ./ai-service
+    container_name: facetrack-ai
+    ports:
+      - "8000:8000"
+    networks:
+      - facetrack-net
+
+  backend:
+    build: ./backend
+    container_name: facetrack-backend
+    environment:
+      - DB_URL=jdbc:postgresql://postgres:5432/facetrack
+      - DB_USER=${DB_USER:-postgres}
+      - DB_PASSWORD=${DB_PASSWORD:-postgres}
+      - JWT_SECRET=${JWT_SECRET:-404E635266556A586E3272357538782F413F4428472B4B6250645367566B5970}
+      - AI_SERVICE_URL=http://ai-service:8000
+    ports:
+      - "8080:8080"
+    depends_on:
+      - postgres
+      - ai-service
+    networks:
+      - facetrack-net
+
+  frontend:
+    build: ./frontend
+    container_name: facetrack-frontend
+    ports:
+      - "80:80"
+    networks:
+      - facetrack-net
+
+volumes:
+  pgdata:
+
+networks:
+  facetrack-net:

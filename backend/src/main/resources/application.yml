@@ -1,0 +1,42 @@
+spring:
+  application:
+    name: facetrack
+  main:
+    allow-bean-definition-overriding: true
+  datasource:
+    url: jdbc:postgresql://localhost:8005/facetrack
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+jwt:
+  secret: ${JWT_SECRET:MjAyNjA1MTJGYWNlVHJhY2tTZWNyZXRLZXlGb3JKV1RBdXRoZW50aWNhdGlvblB1cnBvc2Vz}
+  expiration: 86400000 # 1 day
+
+spring.mail:
+  host: ${SMTP_HOST:smtp.gmail.com}
+  port: ${SMTP_PORT:587}
+  username: ${SMTP_USERNAME:your_email@gmail.com}
+  password: ${SMTP_PASSWORD:your_app_password}
+  properties:
+    mail:
+      smtp:
+        auth: true
+        starttls:
+          enable: true
+
+twilio:
+  account-sid: ${TWILIO_ACCOUNT_SID:your_sid}
+  auth-token: ${TWILIO_AUTH_TOKEN:your_token}
+  phone-number: ${TWILIO_PHONE_NUMBER:your_twilio_number}
+
+server:
+  port: 8080
